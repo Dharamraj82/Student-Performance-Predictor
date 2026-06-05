@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Logistic Regression,1.0,1.0,1.0,1.0
+Decision Tree,0.98,1.0,0.98,0.98989898989899
+Random Forest,1.0,1.0,1.0,1.0
+KNN,1.0,1.0,1.0,1.0

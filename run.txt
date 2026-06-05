@@ -1,0 +1,21 @@
+python preprocess.py
+python visualize.py
+
+python generate_dataset.py(to generate_dataset of 500 Students)
+
+python train.py
+
+python evaluate.py
+
+python predict.py
+[Attendance: 90
+Study Hours: 5
+Assignments: 85
+Internal Marks: 80
+Previous Semester Marks: 82]
+
+cd ../gui
+python app.py
+
+
+venv\Scripts\streamlit run gui\streamlit_app.py
